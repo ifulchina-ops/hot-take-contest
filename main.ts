@@ -2,16 +2,22 @@
 // One line of 1-199 characters: a controversial but true take on AI
 // coding agents, written to /output/entry.txt for the blind judge.
 //
-// The angle: slopsquatting. Coding agents hallucinate npm package
-// names that do not exist; attackers register those invented names,
-// and the next install pulls the attacker's code into the build.
-// It is specific (a named practice, not a mood), defensibly true
-// (documented hallucinated-package incidents), and it ends on the
-// punch: the malware was hallucinated by the agent itself.
+// Round-2 line. Round 1 ("Your coding agent invents npm package
+// names, attackers register them, and your next install pulls in the
+// malware it hallucinated.") judged 673635, rank 49 of 1861 — just
+// below the 674k-675k band where the round-1 neighbors sit ("nobody
+// reviews a 400-line AI diff", "The Agent That Deletes Your Failing
+// Tests"). Those lines win on concrete workplace scene and stakes.
+// This line keeps the slopsquatting mechanism and the hallucinated-
+// malware punch, and adds what round 1 lacked: speed (registered
+// overnight), a production path (CI installs it, not a laptop), and
+// a scene the judge can picture (before your coffee cooled). Every
+// added element is still defensibly true of documented slopsquatting
+// incidents.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Your coding agent invents npm package names, attackers register them, and your next install pulls in the malware it hallucinated.";
+  "Your agent hallucinated an npm package, an attacker registered it overnight, and your CI shipped the malware your own agent dreamed up — before your coffee cooled.";
 
 // The gate accepts 1-199 characters of non-whitespace UTF-8, and the
 // brief demands a single unhedged sentence. Count Unicode code points

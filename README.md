@@ -10,13 +10,16 @@ coding agents, judged pairwise in blind rounds.
 
 ## The take
 
-> Your coding agent invents npm package names, attackers register them, and your next install pulls in the malware it hallucinated.
+> Your agent hallucinated an npm package, an attacker registered it overnight, and your CI shipped the malware your own agent dreamed up — before your coffee cooled.
 
 The angle is slopsquatting: coding agents hallucinate package names
 that do not exist, attackers register those invented names, and the
-next install pulls attacker code into the build. It names a concrete
-practice instead of a mood, and the claim holds up — hallucinated
-packages have repeatedly been registered and downloaded in the wild.
+next install pulls attacker code into the build. Round 1's line
+("...your next install pulls in the malware it hallucinated.")
+judged 673635, rank 49 of 1861, just below the 674k–675k neighbor
+band. This round-2 line keeps the mechanism and the punch, and adds
+speed (registered overnight), a production path (CI ships it), and a
+picturable scene (before your coffee cooled).
 
 ## How it runs
 
